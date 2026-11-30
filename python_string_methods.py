@@ -210,5 +210,28 @@ find(sub, beg, end)     Searches for the substring sub within the string or a sp
 index(sub, beg, end)    Similar to find(), but raises a ValueError if the substring sub is not found.
 replace(old, new, max)  Replaces occurances of a substring old with new, replacing all occurances unless max is specified. 
 rfind(sub, beg, end)    Searches from the substring sub from the end of the string or a specified substring, and returns the index of the last occurances of -1 if not found. 
-rindex(sub, beg, end)   
+rindex(sub, beg, end)   Similar to rfind(), but raises a ValueError if the substring sub is not found.
+startswith(sub, beg, end)   Checks if the string or a specified substring starts with the substring sub and returns True or False.
+endswith(suffix, beg, end)  Checks if the string or a specified substring ends with the suffix suffix and returns True or False.
+"""
+
+text = "hello world, hello universe, hello multiverse"
+print("Occurances of 'hello':",text.count('hello'))
+print("Index of the work 'universe':", text.find('universe'))
+print("Index of the work 'universe':", text.index('universe'))
+print("Replace 'hello' with 'goodbye':", text.replace('hello', 'goodbye'))
+print("Find index of the word 'hello' searching from the right: ", text.rfind('hello'))
+print("Find index of the word 'hello' searching from the right: ", text.rindex('hello'))
+print("Check if the string starts with 'hello':", text.startswith('hello'))
+print("Check if the string ends with 'multiverse': ", text.endswith('multiverse'))
+
+"""
+Explanation:
+
+"""
+
+"""
+The string methods discussed in this lesson ar fundemental to effective text manipulation in Python, enabling you to format, search, and alter strings efficiently.
+These tools are indispensable for data processing, ensuring data integrity and simplifying interactions with text across various applications.
+By leveraging these methods, Python programmers can enhance the flexibility and robustness of their code, making it well-suited for a wife range of programming tasks involving textual data.
 """
