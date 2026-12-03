@@ -127,3 +127,41 @@ a.pop(1) : Removes the element at index 1, which is 10, from the array a.
 The remaining elements shift left to fill the gap.
 """
 
+"""
+Search - Finding Elements
+You can search for an element by its value to retrieve its index in the array.
+"""
+
+# Example - Searching an Array
+import array as arr
+a = arr.array('i', [1, 2, 3, 4, 5])
+index_of_three = a.index(3) # Find the index of the element 3. Returns the index.
+print("Index of 3: ", index_of_three)
+"""
+Explanation:
+a.index(3) : Searches for the first occurence of the integer 3 in the array a and returns its index, which is 2.
+"""
+
+"""
+Update - Modifying Elements
+Updating an array involves changing the value of an element at a specified index.
+"""
+
+# Example - Modifying Elements in an Array
+
+import array as arr
+a = arr.array('i', [1, 2, 3, 4, 5])
+print("Before update: ", a.tolist())
+a[2] = 20 # Update the third element (index 2) to 20.
+print("After update: ", a.tolist())
+
+"""
+Explanation
+a[2] = 20 : Modified the element at index 2 (originally 3) to 20.
+This operation directly alters the content of the array at the specific index, demonstrating the mutable nature of Python arrays.
+"""
+
+"""
+These examples comprehensively demonstrate basic operations on arrays in Python, showing how to manipulate array data effectively. 
+These operations form the foundation for working with arrays in applications that require efficient data handling.
+"""
