@@ -66,11 +66,16 @@ print("After my_list.clear():", my_list)
 
 """
 Explanation
-my_list.append(6) - 
-my_list.insert(0,10)
-my_list.extend(second_list)
-my_list.remove(5)
-my_list.pop(2)
-my_list.pop()
-my_list.clear()
+my_list.append(6) - Adds 6 to the end of the my_list list.
+my_list.insert(0,10) - Inserts 10 at the index 0 in my_list, and shifts all other elements right of this index to the right.
+my_list.extend(second_list) - Adds the elements of second_list to the end of my_list and extends my_list accordingly.
+my_list.remove(5) - Removes the first occurances of 5 in my_list, keeps all other instances.
+my_list.pop(2) - Pops and returns the element associated with index 2 of my_list.
+my_list.pop() - Pops and returns the last element in my_list.
+my_list.clear() - Clears all the elements in my_list and makes it an empty list. Empties the list, removing all items.
+"""
+
+"""
+These methods provide robust options for managing the contents of lists in Python.
+By adding and removing items, you can tailor list operations to fit specific needs in data processing and manipulation tasks.
 """
