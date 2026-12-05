@@ -13,23 +13,30 @@ append(obj)             Adds an item obj to the end of the list.    O(1)
 
 clear()                 Empities the list, removing all its items.  O(1)
 
-copy()                  Create a duplicate of the list
+copy()                  Create a duplicate of the list.             O(n)
 
-count(obj)
+count(obj)              Tallies the occurence of obj within the     O(n)
+                        list.
+extend(seq)             Merges another iterable seq into the list.  O(k)
 
-extend(seq)
+index(obj)              Finds the first appearance of obj and       O(n)
+                        returns its position.
+insert(index, obj)      Inserts obj at the specified index.         O(n)
 
-index(obj)
+pop(obj=list[-1])       Extracts and returns the item at obj        O(1) for last item
+                        index, defaults to the last item.           O(n) for other positions
+remove(obj)             Inverts the order of items in the list.     O(n)
 
-insert(index, obj)
+reverse()               Inverts the order of items in the list.     O(n)
 
-pop(obj=list[-1])
+sort([func])            Organizes the list items. If func is        O(n log n)
+                        provided, it uses this function for sorting
+"""
 
-remove(obj)
+# Example - List Methids
+numbers = [1, 2, 3, 4, 5]
 
-reverse()
-
-sort([func])
-
-
+"""
+These examples highlights how list methods can be utilized to manage and manipulate list data effectively.
+By using these built-in method, Python developers can perform a wide range of list operations effectively and intuitively.
 """
