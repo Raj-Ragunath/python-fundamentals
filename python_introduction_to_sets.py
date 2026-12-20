@@ -39,5 +39,54 @@ color_set uses the set() function with a list that includes duplicates, which ar
 Updating a Set
 Sets a mutable, meaning you can add items after the set has been created.
 The add() method adds a single element, and the update() method can add multiple elements (from another set, list, or any iterable).
+"""
 
+# Example : Adding elements to a Set
+
+# Starting with a simple set
+num_set = {1,2,3}
+print("Original Set:", num_set)
+
+# Adding a single element
+num_set.add(4)
+print("After adding 4", num_set)
+
+# Adding multiple elements
+num_set.update([1, 2, 3, 4, 5, 6, 7, 8])
+print("Updated set:", num_set)
+
+"""
+Explanation:
+num_set is initialized with {1, 2, 3}
+num_set.add(4) add the number 4 to the set.
+num_set.update([1, 2, 3, 4, 5, 6, 7,8]) adds 5, 6, 7 and 8 to the set, as 1, 2, 3, and 4 are duplicates. This uses the update() method for adding multiple items.
+"""
+
+"""
+Removing Items from a Set
+Items can be removed from a set using methods like remove() or discard(). While remove() will raise an error if the item does not exist, discard() will not.
+"""
+
+# Example : Removing Elements from a Set
+
+# Define a set
+my_set = {10, 20, 30, 40, 50}
+print("Initial Set:", my_set)
+
+# Using remove() to Remove 30
+my_set.remove(30)
+print("Set with 30 removed:", my_set)
+
+# Removing an element with discard()
+my_set.discard(60)
+print("After discarding 60:", my_set)
+
+"""
+Explanation:
+my_set starts with {10, 20, 30, 40, 50}
+my_set.remove(30) removes from the set.
+my_set.discard(60) attempts to discard 60. Since 60 is not in the set, nothing happens and no error is raised.
+
+Note: Use discard() when the item may be missing. Use remove() when a missing item is a mistake.
+Note: remove() takes out an item that exists, discard() ignores a missing item, and remove() on a missing item raises KeyError.
 """
