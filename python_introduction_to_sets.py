@@ -90,3 +90,48 @@ my_set.discard(60) attempts to discard 60. Since 60 is not in the set, nothing h
 Note: Use discard() when the item may be missing. Use remove() when a missing item is a mistake.
 Note: remove() takes out an item that exists, discard() ignores a missing item, and remove() on a missing item raises KeyError.
 """
+
+"""
+Copying a Set
+To make a copy of a set, you can use the copy() method. This creates a new set that is a copy of the original, allowing you to modify one set without affecting the other.
+"""
+
+# Example - Copying a Set
+# Original Set
+original_set = {'a', 'b', 'c'}
+print("Original Set:", original_set)
+
+copied_set = original_set.copy()
+print("Copied Set:", copied_set)
+
+"""
+Explanation:
+original_set containrs {'a', 'b', 'c'}.
+copied_set = original_set.sopy() creates a copy of original_set, resulting in another set being created with the same elements.
+"""
+
+"""
+Looping Through a Set
+Although sets are unordered, you can still loop through the set items using a for loop. 
+This can be useful for applying operations to each item.
+"""
+
+# Example - Iterating Over a Set
+# Define a set
+char_set = {'X', 'Y', 'Z'}
+print("Character Set:", char_set)
+
+# Loop through the set
+for char in char_set:
+    print("Character:", char)
+
+"""
+Explanation:
+char_set is initialized with the characters {'X', 'Y', 'Z'}.
+The for loop iterates through each element in the set, printing them one by one. The output order may vary, because sets are unordered.
+"""
+
+"""
+This introduction to Python sets covers the basics of creating an manipulating sets, including adding and removing items, copying sets, and iterating over them. 
+These operations are the basis of working with sets in Python, and they let you manage collections of unique items efficiently.
+"""
